@@ -50,7 +50,7 @@ export default function Layout() {
                   href: "#home"
                 },
                 {
-                  text: "3D Ecosystem",
+                  text: "Capabilities & Systems",
                   href: "#model"
                 },
                 {

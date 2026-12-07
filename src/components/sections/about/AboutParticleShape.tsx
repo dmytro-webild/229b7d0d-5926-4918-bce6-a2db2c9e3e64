@@ -1,7 +1,6 @@
 import BlurReveal from "@/components/kit/BlurReveal";
 import StarButton from "@/components/kit/StarButton";
-import InteractiveZSymbol from "@/components/sections/hero/InteractiveZSymbol";
-import { ShieldCheck, Target, Lightbulb, Users, Lock, Sparkles } from "lucide-react";
+import { ShieldCheck, Target, Lightbulb, Users, Lock, Sparkles, Cpu } from "lucide-react";
 
 type AboutParticleShapeProps = {
   title?: string;
@@ -88,11 +87,33 @@ export default function AboutParticleShape({
           </div>
         </div>
 
-        {/* Founding Principle & Interactive 3D Z Emblem Showcase */}
-        <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-center">
-          {/* 3D Z Emblem on Left / Top */}
-          <BlurReveal delay={0.1} className="lg:col-span-5 flex justify-center">
-            <InteractiveZSymbol />
+        {/* Founding Principle & Engineering Excellence Showcase */}
+        <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-stretch">
+          {/* Engineering Excellence Card on Left */}
+          <BlurReveal delay={0.1} className="lg:col-span-5 flex flex-col justify-between border border-border bg-[color-mix(in_srgb,var(--card)_80%,transparent)] p-6 lg:p-8 backdrop-blur-[16px]">
+            <div className="flex flex-col gap-4">
+              <div className="flex items-center gap-2 text-primary font-mono text-[length:var(--text-label)] tracking-[0.15em] uppercase">
+                <Cpu className="size-4" />
+                <span>ENGINEERING EXCELLENCE</span>
+              </div>
+              <h3 className="text-[length:var(--text-h3)] font-sans tracking-tight text-foreground font-medium">
+                Built for High Reliability & Scale
+              </h3>
+              <p className="text-[length:var(--text-small)] text-muted-foreground leading-relaxed">
+                Our engineering process enforces strict type safety, modular architecture, and zero redundant code to guarantee long-term operational success.
+              </p>
+            </div>
+            
+            <div className="grid grid-cols-2 gap-4 border-t border-border/60 pt-4 mt-6 font-mono text-[length:var(--text-small)]">
+              <div className="flex flex-col gap-1">
+                <span className="text-[11px] text-muted-foreground uppercase">Deliverables</span>
+                <span className="text-primary font-medium">Full IP Ownership</span>
+              </div>
+              <div className="flex flex-col gap-1">
+                <span className="text-[11px] text-muted-foreground uppercase">Integration</span>
+                <span className="text-primary font-medium">Native APIs</span>
+              </div>
+            </div>
           </BlurReveal>
 
           {/* Founding Principle Card on Right */}

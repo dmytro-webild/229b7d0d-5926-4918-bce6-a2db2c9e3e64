@@ -34,7 +34,7 @@ export default function HeroDrift({
         {logoSrc && (
           <BlurReveal
             delay={introDelay}
-            className="mb-4 inline-flex items-center gap-3 border border-border bg-[color-mix(in_srgb,var(--background)_85%,transparent)] px-3.5 py-1.5 backdrop-blur-[14px]"
+            className="mb-4 inline-flex items-center gap-3 border border-border/60 px-3.5 py-1.5"
           >
             <img
               src={logoSrc}

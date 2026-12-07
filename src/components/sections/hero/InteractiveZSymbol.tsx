@@ -139,15 +139,9 @@ export default function InteractiveZSymbol({ className }: { className?: string }
       onPointerMove={handlePointerMove}
       onPointerUp={handlePointerUp}
       onPointerCancel={handlePointerUp}
-      className={`group relative w-full aspect-square max-w-[340px] cursor-grab active:cursor-grabbing select-none border border-[color-mix(in_srgb,var(--primary)_35%,var(--border))] bg-[color-mix(in_srgb,var(--background)_85%,transparent)] p-4 backdrop-blur-[16px] transition-all duration-300 hover:border-primary/70 hover:shadow-[0_0_35px_rgba(212,175,55,0.18)] ${className ?? ""}`}
+      className={`group relative w-full aspect-square max-w-[340px] cursor-grab active:cursor-grabbing select-none ${className ?? ""}`}
     >
-      {/* Metallic Corner Ticks */}
-      <div className="pointer-events-none absolute -left-px -top-px size-3 border-l-2 border-t-2 border-primary" />
-      <div className="pointer-events-none absolute -right-px -top-px size-3 border-r-2 border-t-2 border-primary" />
-      <div className="pointer-events-none absolute -bottom-px -left-px size-3 border-b-2 border-l-2 border-primary" />
-      <div className="pointer-events-none absolute -bottom-px -right-px size-3 border-b-2 border-r-2 border-primary" />
-
-      <div className="relative flex h-full flex-col justify-between overflow-hidden border border-border/80 bg-[color-mix(in_srgb,var(--background)_92%,transparent)] p-4">
+      <div className="relative flex h-full flex-col justify-between overflow-hidden p-2">
         {/* Header Tag */}
         <div className="flex items-center justify-between text-[length:var(--text-label)] font-mono text-muted-foreground uppercase tracking-[0.15em]">
           <span className="flex items-center gap-1.5 text-primary font-medium">
@@ -182,7 +176,7 @@ export default function InteractiveZSymbol({ className }: { className?: string }
         </div>
 
         {/* Tagline Footer */}
-        <div className="relative border-t border-border/80 pt-3 text-center">
+        <div className="relative pt-2 text-center">
           <p className="font-mono text-[length:var(--text-label)] tracking-[0.2em] text-muted-foreground uppercase font-medium">
             PEOPLE. PROCESSES. PROGRESS.
           </p>

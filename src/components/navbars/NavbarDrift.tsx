@@ -13,7 +13,7 @@ type NavbarDriftProps = {
 
 export default function NavbarDrift({
   brand = "Drift",
-  logoSrc = "https://storage.googleapis.com/webild/users/user_3NAGvHoBA3wO0guK1t0kncVxfxi/uploaded-1796684110632-f4bmh2gd.jpg",
+  logoSrc = "https://storage.googleapis.com/webild/users/user_3NAGvHoBA3wO0guK1t0kncVxfxi/uploaded-1796685982359-cvftf2x9.jpg",
   navItems = [
     { name: "Home", href: "#home" },
     { name: "Engine", href: "#engine" },
@@ -35,7 +35,7 @@ export default function NavbarDrift({
             <img
               src={logoSrc}
               alt="ZAIRADIX logo"
-              className="size-5 object-contain"
+              className="h-6 w-auto object-contain max-w-[140px]"
             />
             <p className="whitespace-nowrap font-medium tracking-wide">{brand}</p>
           </a>

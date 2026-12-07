@@ -20,7 +20,7 @@ export default function HeroDrift({
   tags = ["Custom Applications", "AI Systems", "Workflow Automation"],
   primaryButton = { text: "Discuss Your Project", href: "#contact" },
   secondaryButton = { text: "View Capabilities", href: "#services" },
-  logoSrc = "https://storage.googleapis.com/webild/users/user_3NAGvHoBA3wO0guK1t0kncVxfxi/uploaded-1796684110632-f4bmh2gd.jpg",
+  logoSrc = "https://storage.googleapis.com/webild/users/user_3NAGvHoBA3wO0guK1t0kncVxfxi/uploaded-1796685982359-cvftf2x9.jpg",
   introDelay = 0,
   className,
 }: HeroDriftProps) {
@@ -40,7 +40,7 @@ export default function HeroDrift({
             <img
               src={logoSrc}
               alt="ZAIRADIX emblem logo"
-              className="size-4 object-contain"
+              className="h-5 w-auto object-contain max-w-[120px]"
             />
             <span className="inline-block size-2 rounded-full bg-emerald-400 animate-pulse" />
             <span className="font-mono text-[length:var(--text-label)] font-medium tracking-[0.2em] uppercase text-primary">

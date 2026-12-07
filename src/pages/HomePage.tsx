@@ -23,7 +23,6 @@ export default function HomePage() {
       <div id="home" data-webild-section="HeroDrift" data-webild-section-id="HeroDrift-1" data-section="home">
         <HeroDrift
           logoSrc="https://storage.googleapis.com/webild/users/user_3NAGvHoBA3wO0guK1t0kncVxfxi/uploaded-1796684110632-f4bmh2gd.jpg"
-          laptopImageSrc="https://storage.googleapis.com/webild/users/user_3NAGvHoBA3wO0guK1t0kncVxfxi/uploaded-1796683209741-2c6k5sge.png"
           title="Intelligent software for business."
           description="ZAIRADIX builds custom applications, AI systems, and automation that simplify operations across industries."
           tags={[

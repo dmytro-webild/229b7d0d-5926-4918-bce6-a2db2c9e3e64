@@ -23,6 +23,7 @@ export default function HomePage() {
       <div id="home" data-webild-section="HeroDrift" data-webild-section-id="HeroDrift-1" data-section="home">
         <HeroDrift
           logoSrc="https://storage.googleapis.com/webild/users/user_3NAGvHoBA3wO0guK1t0kncVxfxi/uploaded-1796684110632-f4bmh2gd.jpg"
+          laptopImageSrc="https://storage.googleapis.com/webild/users/user_3NAGvHoBA3wO0guK1t0kncVxfxi/uploaded-1796683209741-2c6k5sge.png"
           title="Intelligent software for business."
           description="ZAIRADIX builds custom applications, AI systems, and automation that simplify operations across industries."
           tags={[
@@ -40,11 +41,8 @@ export default function HomePage() {
 
       <div id="model" data-webild-section="AboutParticleShape" data-webild-section-id="AboutParticleShape-1" data-section="model">
         <AboutParticleShape
-          title="Solutions Ecosystem"
-          description="Customized software to power your specific industry requirements."
-          note="Built around your business workflows."
-          hint="Rotate 3D view"
-          touchHint="Drag to rotate"
+          title="Built to solve. Designed to last."
+          description="An independent technology company focused on practical innovation and long-term client value."
           primaryButton={{
             text: "Discuss Project",
             href: "#contact"

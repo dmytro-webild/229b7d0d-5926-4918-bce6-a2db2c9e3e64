@@ -1,93 +1,183 @@
-import { useEffect, useRef, useState } from "react";
-import { clsx, type ClassValue } from "clsx";
-import { twMerge } from "tailwind-merge";
 import BlurReveal from "@/components/kit/BlurReveal";
-
-const cn = (...inputs: ClassValue[]) => twMerge(clsx(inputs));
-
-type Cta = { text: string; href: string };
+import StarButton from "@/components/kit/StarButton";
+import InteractiveZSymbol from "@/components/sections/hero/InteractiveZSymbol";
+import { ShieldCheck, Target, Lightbulb, Users, Lock, Sparkles } from "lucide-react";
 
 type AboutParticleShapeProps = {
   title?: string;
   description?: string;
-  note?: string;
-  hint?: string;
-  touchHint?: string;
-  primaryButton?: Cta;
+  primaryButton?: { text: string; href: string };
   ariaLabel?: string;
   className?: string;
 };
 
-const STAR = "M11 2v18M2 11h18M4.6 4.6l12.8 12.8M17.4 4.6 4.6 17.4";
+const PRINCIPLES = [
+  {
+    icon: ShieldCheck,
+    title: "Integrity",
+    description: "Be transparent about capabilities, limitations, commitments and delivery.",
+  },
+  {
+    icon: Target,
+    title: "Precision",
+    description: "Build around actual business requirements.",
+  },
+  {
+    icon: Lightbulb,
+    title: "Innovation",
+    description: "Use modern technology when it provides a practical advantage.",
+  },
+  {
+    icon: Users,
+    title: "Partnership",
+    description: "Focus on long-term client relationships.",
+  },
+  {
+    icon: Lock,
+    title: "Responsibility",
+    description: "Treat business information and operational reliability seriously.",
+  },
+  {
+    icon: Sparkles,
+    title: "Simplicity",
+    description: "Make sophisticated technology straightforward to use.",
+  },
+];
 
-const AboutParticleShape = ({
-  title = "Any shape, in particles",
-  description = "The shape comes from the 3D library. Any model there can turn into a cloud like this one.",
-  note = "Reduced motion keeps it still.",
-  hint = "Move across it",
-  touchHint = "Drag across it",
-  primaryButton = { text: "Start a project", href: "#contact" },
+export default function AboutParticleShape({
+  title = "Built to solve. Designed to last.",
+  description = "An independent technology company focused on practical innovation and long-term client value.",
+  primaryButton = { text: "Discuss Your Project", href: "#contact" },
   ariaLabel,
   className,
-}: AboutParticleShapeProps) => {
-  const hintRef = useRef<HTMLParagraphElement>(null);
-  const [touch, setTouch] = useState(false);
-
-  useEffect(() => {
-    setTouch(matchMedia("(hover: none)").matches);
-    const hide = () => {
-      if (hintRef.current) hintRef.current.style.opacity = "0";
-    };
-    addEventListener("pointermove", hide, { once: true });
-    return () => removeEventListener("pointermove", hide);
-  }, []);
-
+}: AboutParticleShapeProps) {
   return (
-    <section data-drift="model" aria-label={ariaLabel ?? title} className={cn("relative h-svh min-h-[47.5rem] overflow-x-clip", className)}>
-      <div className="relative h-full">
-        <div className="relative mx-auto flex h-full w-[var(--container)] flex-col justify-between pt-[clamp(6rem,14svh,9rem)] pb-[clamp(1.875rem,4svh,2.5rem)] lg:pt-[50svh]">
-          <div className="flex items-start justify-between gap-[var(--gap)]">
-            {description && (
-              <div className="border border-border bg-[color-mix(in_srgb,var(--background)_85%,transparent)] p-[1.375rem] backdrop-blur-[14px] lg:p-8">
-                <BlurReveal as="p" className="max-w-[18.75rem] text-balance text-[length:var(--text-label)] uppercase leading-[1.35] tracking-[0.02em] lg:max-w-[22.5rem]">
-                  {description}
-                </BlurReveal>
-              </div>
-            )}
-            {note && (
-              <div className="hidden border border-border bg-[color-mix(in_srgb,var(--background)_85%,transparent)] p-[1.375rem] backdrop-blur-[14px] lg:block lg:p-8">
-                <BlurReveal as="p" delay={0.1} className="max-w-[14.375rem] text-balance text-right text-[length:var(--text-label)] uppercase leading-[1.35] tracking-[0.02em]">
-                  {note}
-                </BlurReveal>
-              </div>
-            )}
-          </div>
-          {hint && (
-            <p ref={hintRef} className="absolute left-1/2 top-[26svh] -translate-x-1/2 whitespace-nowrap border border-border bg-[color-mix(in_srgb,var(--background)_85%,transparent)] px-3.5 py-2 backdrop-blur-[14px] text-[length:var(--text-label)] uppercase tracking-[0.2em] text-muted-foreground transition-opacity duration-[var(--dur-base)]">
-              {touch ? touchHint : hint}
-            </p>
-          )}
-          <div className="flex flex-col-reverse gap-[clamp(1.5rem,3vw,3rem)] border border-border bg-[color-mix(in_srgb,var(--background)_85%,transparent)] p-[1.375rem] backdrop-blur-[14px] lg:flex-row lg:items-end lg:justify-between lg:p-8">
-            {primaryButton && (
-              <BlurReveal delay={0.1} className="flex gap-1.5">
-                <a href={primaryButton.href} className="btn-primary flex-1 lg:flex-none">
-                  <p className="btn-label">{primaryButton.text}</p>
-                </a>
-                <a href={primaryButton.href} aria-label={primaryButton.text} className="btn-primary btn-star">
-                  <svg viewBox="0 0 22 22" aria-hidden="true">
-                    <path d={STAR} stroke="currentColor" strokeWidth="1.4" fill="none" />
-                  </svg>
-                </a>
+    <section
+      data-drift="about"
+      aria-label={ariaLabel ?? "About ZAIRADIX"}
+      className={`relative py-[var(--section-space)] overflow-x-clip ${className ?? ""}`}
+    >
+      <div className="mx-auto w-[var(--container)] flex flex-col gap-16 lg:gap-24">
+        {/* Top Hero / Header Section of About */}
+        <div className="flex flex-col gap-6">
+          <BlurReveal className="inline-flex items-center gap-2 border border-border bg-[color-mix(in_srgb,var(--background)_85%,transparent)] px-3 py-1 w-fit backdrop-blur-[14px]">
+            <span className="font-mono text-[length:var(--text-label)] tracking-[0.2em] uppercase text-primary">
+              ABOUT ZAIRADIX
+            </span>
+          </BlurReveal>
+
+          <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-end">
+            <div className="lg:col-span-8">
+              <BlurReveal
+                as="h2"
+                words={title}
+                className="text-balance text-[length:var(--text-h1)] font-sans tracking-tight"
+              />
+              <BlurReveal
+                as="p"
+                delay={0.15}
+                className="mt-4 max-w-[36rem] text-balance text-[length:var(--text-body-lg)] text-muted-foreground"
+              >
+                {description}
               </BlurReveal>
-            )}
-            <BlurReveal as="h2" delay={0.2} className="max-w-[12ch] text-balance text-[length:var(--text-h1)] lg:text-right">
-              {title}
+            </div>
+
+            <BlurReveal delay={0.25} className="lg:col-span-4 lg:flex lg:justify-end">
+              <StarButton text={primaryButton.text} href={primaryButton.href} />
             </BlurReveal>
           </div>
         </div>
+
+        {/* Founding Principle & Interactive 3D Z Emblem Showcase */}
+        <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-center">
+          {/* 3D Z Emblem on Left / Top */}
+          <BlurReveal delay={0.1} className="lg:col-span-5 flex justify-center">
+            <InteractiveZSymbol />
+          </BlurReveal>
+
+          {/* Founding Principle Card on Right */}
+          <BlurReveal delay={0.2} className="lg:col-span-7 flex flex-col gap-6 border border-border bg-[color-mix(in_srgb,var(--card)_80%,transparent)] p-6 lg:p-10 backdrop-blur-[16px]">
+            <div className="flex items-center gap-2 text-primary font-mono text-[length:var(--text-label)] tracking-[0.15em] uppercase">
+              <span className="size-1.5 rounded-full bg-primary" />
+              <span>OUR FOUNDING PRINCIPLE</span>
+            </div>
+
+            <h3 className="text-[length:var(--text-h2)] font-sans tracking-tight text-foreground">
+              Technology should create meaningful value.
+            </h3>
+
+            <p className="text-[length:var(--text-body-lg)] text-muted-foreground leading-relaxed">
+              Zairadix builds intelligent systems that help businesses operate more efficiently. We begin by understanding how an organization works, then engineer solutions that make daily work easier, clearer and more reliable.
+            </p>
+
+            <blockquote className="border-l-2 border-primary pl-4 py-1 italic font-sans text-[length:var(--text-body-lg)] text-foreground bg-[color-mix(in_srgb,var(--primary)_8%,transparent)] p-4">
+              &ldquo;We build technology around your business, not your business around technology.&rdquo;
+            </blockquote>
+
+            <p className="font-mono text-[length:var(--text-small)] text-muted-foreground border-t border-border/60 pt-4">
+              We consider suitable projects internationally, across industries where a tailored solution can provide practical value.
+            </p>
+          </BlurReveal>
+        </div>
+
+        {/* What Guides Our Work: 6 Core Principles */}
+        <div className="flex flex-col gap-10">
+          <div className="flex flex-col gap-3">
+            <BlurReveal className="font-mono text-[length:var(--text-label)] tracking-[0.2em] uppercase text-primary">
+              WHAT GUIDES OUR WORK
+            </BlurReveal>
+            <BlurReveal as="h3" words="Principles before promises." className="text-[length:var(--text-h2)] font-sans tracking-tight" />
+          </div>
+
+          <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
+            {PRINCIPLES.map((item, index) => {
+              const Icon = item.icon;
+              return (
+                <BlurReveal
+                  key={item.title}
+                  delay={0.08 * index}
+                  className="group relative flex flex-col justify-between border border-border bg-[color-mix(in_srgb,var(--card)_70%,transparent)] p-6 backdrop-blur-[12px] transition-all duration-300 hover:border-primary/60 hover:shadow-[0_0_35px_rgba(212,175,55,0.14)]"
+                >
+                  <div className="flex flex-col gap-4">
+                    <div className="flex items-center justify-between border-b border-border/80 pb-4">
+                      <span className="font-mono text-[length:var(--text-h3)] font-medium text-foreground">
+                        {item.title}
+                      </span>
+                      <Icon className="size-5 text-primary transition-transform group-hover:scale-110" />
+                    </div>
+                    <p className="text-[length:var(--text-small)] text-muted-foreground leading-relaxed">
+                      {item.description}
+                    </p>
+                  </div>
+                </BlurReveal>
+              );
+            })}
+          </div>
+        </div>
+
+        {/* Founder Spotlight */}
+        <BlurReveal delay={0.2} className="grid grid-cols-1 gap-8 lg:grid-cols-12 border border-border bg-[color-mix(in_srgb,var(--card)_85%,transparent)] p-6 lg:p-10 backdrop-blur-[16px]">
+          <div className="lg:col-span-4 flex flex-col justify-between border-b lg:border-b-0 lg:border-r border-border pb-6 lg:pb-0 lg:pr-8">
+            <div>
+              <span className="font-mono text-[length:var(--text-label)] tracking-[0.2em] uppercase text-primary block mb-2">
+                FOUNDER
+              </span>
+              <h3 className="text-[length:var(--text-h2)] font-sans tracking-tight text-foreground">
+                Zaid Aburadi
+              </h3>
+              <p className="font-mono text-[length:var(--text-small)] text-muted-foreground mt-1">
+                Founder, Zairadix
+              </p>
+            </div>
+          </div>
+
+          <div className="lg:col-span-8 flex items-center">
+            <p className="text-[length:var(--text-body-lg)] text-muted-foreground leading-relaxed">
+              Zaid Aburadi founded Zairadix with a vision to make intelligent technology practical and accessible for businesses. His focus is on developing tailored systems that address operational challenges and create measurable business value.
+            </p>
+          </div>
+        </BlurReveal>
       </div>
     </section>
   );
-};
-
-export default AboutParticleShape;
+}

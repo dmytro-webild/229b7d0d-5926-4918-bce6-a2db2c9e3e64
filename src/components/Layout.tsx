@@ -8,7 +8,7 @@ export default function Layout() {
       <header data-webild-section="Header">
         <NavbarDrift
           brand="ZAIRADIX"
-          logoSrc="https://storage.googleapis.com/webild/users/user_3NAGvHoBA3wO0guK1t0kncVxfxi/uploaded-1796683728561-q0ifr9s6.png"
+          logoSrc="https://storage.googleapis.com/webild/users/user_3NAGvHoBA3wO0guK1t0kncVxfxi/uploaded-1796684110632-f4bmh2gd.jpg"
           navItems={[
             {
               name: "Ecosystem",
@@ -39,7 +39,7 @@ export default function Layout() {
       <footer data-webild-section="Footer" data-section="footer">
         <FooterDrift
           brand="ZAIRADIX"
-          logoSrc="https://storage.googleapis.com/webild/users/user_3NAGvHoBA3wO0guK1t0kncVxfxi/uploaded-1796683728561-q0ifr9s6.png"
+          logoSrc="https://storage.googleapis.com/webild/users/user_3NAGvHoBA3wO0guK1t0kncVxfxi/uploaded-1796684110632-f4bmh2gd.jpg"
           note="Intelligent custom software, AI agents, and automation systems engineered around your business operations."
           columns={[
             {

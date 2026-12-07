@@ -1,5 +1,6 @@
 import BlurReveal from "@/components/kit/BlurReveal";
 import StarButton from "@/components/kit/StarButton";
+import InteractiveZSymbol from "@/components/sections/hero/InteractiveZSymbol";
 
 type HeroDriftProps = {
   title?: string;
@@ -18,7 +19,7 @@ export default function HeroDrift({
   tags = ["Custom Applications", "AI Systems", "Workflow Automation"],
   primaryButton = { text: "Discuss Your Project", href: "#contact" },
   secondaryButton,
-  logoSrc = "https://storage.googleapis.com/webild/users/user_3NAGvHoBA3wO0guK1t0kncVxfxi/uploaded-1796683728561-q0ifr9s6.png",
+  logoSrc = "https://storage.googleapis.com/webild/users/user_3NAGvHoBA3wO0guK1t0kncVxfxi/uploaded-1796684110632-f4bmh2gd.jpg",
   introDelay = 0,
   className,
 }: HeroDriftProps) {
@@ -34,7 +35,7 @@ export default function HeroDrift({
                   alt="ZAIRADIX emblem logo"
                   className="size-4 object-contain"
                 />
-                <span className="font-mono text-[length:var(--text-label)] font-medium tracking-[0.15em] uppercase text-muted-foreground">
+                <span className="font-mono text-[length:var(--text-label)] font-medium tracking-[0.15em] uppercase text-primary">
                   ZAIRADIX ECOSYSTEM
                 </span>
               </BlurReveal>
@@ -42,25 +43,9 @@ export default function HeroDrift({
             <BlurReveal as="h1" words={title} delay={introDelay + 0.1} className="max-w-[14ch] text-balance text-[length:var(--text-display)] font-sans tracking-tight" />
           </div>
 
-          {logoSrc && (
-            <BlurReveal delay={introDelay + 0.25} className="w-full lg:col-span-5 flex justify-center lg:justify-end">
-              <div className="group relative w-full max-w-[320px] border border-border bg-[color-mix(in_srgb,var(--background)_85%,transparent)] p-[1.375rem] backdrop-blur-[14px] transition-colors duration-300 hover:border-foreground/40">
-                <div className="relative overflow-hidden border border-border/60 bg-[color-mix(in_srgb,var(--background)_95%,transparent)] p-5 text-center">
-                  <div aria-hidden="true" className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,color-mix(in_srgb,var(--primary)_12%,transparent)_0%,transparent_70%)]" />
-                  <img
-                    src={logoSrc}
-                    alt="ZAIRADIX emblem logo"
-                    className="relative mx-auto aspect-square w-full max-w-[180px] object-contain drop-shadow-[0_0_20px_rgba(56,189,248,0.15)] transition-transform duration-500 group-hover:scale-105"
-                  />
-                  <div className="relative mt-4 border-t border-border/80 pt-3">
-                    <p className="font-mono text-[length:var(--text-label)] tracking-[0.2em] text-muted-foreground uppercase font-medium">
-                      PEOPLE. PROCESSES. PROGRESS.
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </BlurReveal>
-          )}
+          <BlurReveal delay={introDelay + 0.25} className="w-full lg:col-span-5 flex justify-center lg:justify-end">
+            <InteractiveZSymbol />
+          </BlurReveal>
         </div>
 
         <div className="flex-1 min-h-[2rem]" />
@@ -78,7 +63,7 @@ export default function HeroDrift({
                 <BlurReveal delay={introDelay + 0.45} className="flex flex-wrap items-center gap-x-4 gap-y-1 font-mono text-[length:var(--text-label)] text-muted-foreground lg:text-[length:var(--text-small)]">
                   {tags.map((tag, i) => (
                     <div key={tag} className="flex items-center gap-4">
-                      {i > 0 && <div aria-hidden="true" className="hidden size-1 rounded-full bg-current lg:block" />}
+                      {i > 0 && <div aria-hidden="true" className="hidden size-1 rounded-full bg-primary lg:block" />}
                       <p className="whitespace-nowrap uppercase">{tag}</p>
                     </div>
                   ))}

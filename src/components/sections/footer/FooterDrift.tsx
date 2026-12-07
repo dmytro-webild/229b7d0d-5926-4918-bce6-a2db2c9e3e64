@@ -9,7 +9,7 @@ type FooterDriftProps = {
 
 export default function FooterDrift({
   brand = "Drift",
-  logoSrc = "https://storage.googleapis.com/webild/users/user_3NAGvHoBA3wO0guK1t0kncVxfxi/uploaded-1796684110632-f4bmh2gd.jpg",
+  logoSrc = "https://storage.googleapis.com/webild/users/user_3NAGvHoBA3wO0guK1t0kncVxfxi/uploaded-1796685982359-cvftf2x9.jpg",
   note = "A particle layer that reads your visitors and answers in motion.",
   columns = [
     { title: "Engine", links: [{ text: "Overview", href: "#" }, { text: "Shapes", href: "#" }, { text: "Pointer field", href: "#" }, { text: "Performance", href: "#" }] },
@@ -27,7 +27,7 @@ export default function FooterDrift({
             <img
               src={logoSrc}
               alt="ZAIRADIX logo"
-              className="size-6 object-contain"
+              className="h-7 w-auto object-contain max-w-[160px]"
             />
             <p className="font-medium tracking-wide">{brand}</p>
           </a>

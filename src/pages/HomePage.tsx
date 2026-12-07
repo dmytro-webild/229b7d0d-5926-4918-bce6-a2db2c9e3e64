@@ -3,7 +3,6 @@ import AboutParticleShape from "@/components/sections/about/AboutParticleShape";
 import ProcessFillSteps from "@/components/sections/features/ProcessFillSteps";
 import StatementStarPassage from "@/components/sections/statement/StatementStarPassage";
 import ServicesTiltCards from "@/components/sections/features/ServicesTiltCards";
-import TestimonialPaperCarousel from "@/components/sections/testimonial/TestimonialPaperCarousel";
 import ContactInlineField from "@/components/sections/contact/ContactInlineField";
 import ParticleDriftStage from "@/components/kit/ParticleDriftStage";
 import LoaderParticleCount from "@/components/loaders/LoaderParticleCount";
@@ -23,6 +22,7 @@ export default function HomePage() {
 
       <div id="home" data-webild-section="HeroDrift" data-webild-section-id="HeroDrift-1" data-section="home">
         <HeroDrift
+          logoSrc="https://storage.googleapis.com/webild/users/user_3NAGvHoBA3wO0guK1t0kncVxfxi/uploaded-1796683728561-q0ifr9s6.png"
           title="Intelligent software for business."
           description="ZAIRADIX builds custom applications, AI systems, and automation that simplify operations across industries."
           tags={[
@@ -123,43 +123,6 @@ export default function HomePage() {
             }
           ]}
           linkText="Discuss project"
-        />
-      </div>
-
-      <div id="testimonial" data-webild-section="TestimonialPaperCarousel" data-webild-section-id="TestimonialPaperCarousel-1" data-section="testimonial">
-        <TestimonialPaperCarousel
-          tag="Client Impact"
-          title="What partners say about us"
-          items={[
-            {
-              quote: "The container tracking platform streamlined our entire Bill of Lading workflow. Ocean shipments are now updated automatically without manual data entry.",
-              name: "Molly Morales",
-              role: "Logistics Operations Lead",
-              imageSrc: "https://img.b2bpic.net/free-photo/young-businesswomen-working-with-digital-tablet-her-office_1301-6888.jpg",
-              imageAlt: "Young businesswomen working with digital tablet in her office."
-            },
-            {
-              quote: "ZAIRADIX built a matter workflow tool that simplified our client intake and document retrieval across all legal practice teams.",
-              name: "Caleb Hayes",
-              role: "Legal Practice Director",
-              imageSrc: "https://img.b2bpic.net/free-photo/front-view-curly-hair-businessman-surprising-with-idea-sitting-desk-modern-office_140725-94960.jpg",
-              imageAlt: "Front view curly hair businessman surprising with an idea sitting at desk in modern office"
-            },
-            {
-              quote: "Automating our patient appointment intake eliminated administrative bottlenecks. The custom interface fits our clinical routine perfectly.",
-              name: "Priya Patel",
-              role: "Healthcare Operations Head",
-              imageSrc: "https://img.b2bpic.net/free-photo/woman-with-mobile-clipboard_23-2148415859.jpg",
-              imageAlt: "Woman with mobile and clipboard"
-            },
-            {
-              quote: "Our custom inventory and sales reporting dashboard brought real clarity to daily restocking decisions across all store locations.",
-              name: "Ryan Price",
-              role: "Retail Supply Chain Lead",
-              imageSrc: "https://img.b2bpic.net/free-photo/male-ceo-meeting-with-stakeholders-video-call-discuss-investment-plans_482257-116990.jpg",
-              imageAlt: "Male CEO meeting with stakeholders on a video call to discuss investment plans"
-            }
-          ]}
         />
       </div>
 

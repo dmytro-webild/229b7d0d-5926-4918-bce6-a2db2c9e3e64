@@ -28,13 +28,13 @@ export default function HeroDrift({
     <section
       aria-label="Introduction"
       data-drift="hero"
-      className={`relative py-[var(--section-space)] flex flex-col justify-center items-center overflow-x-clip ${className ?? ""}`}
+      className={`relative py-[var(--section-space)] flex flex-col justify-center items-center overflow-x-clip bg-transparent ${className ?? ""}`}
     >
       <div className="w-[var(--container)] mx-auto flex flex-col items-center text-center">
         {logoSrc && (
           <BlurReveal
             delay={introDelay}
-            className="mb-4 inline-flex items-center gap-3 border border-border/60 px-3.5 py-1.5"
+            className="mb-4 inline-flex items-center gap-3 px-3.5 py-1.5"
           >
             <img
               src={logoSrc}

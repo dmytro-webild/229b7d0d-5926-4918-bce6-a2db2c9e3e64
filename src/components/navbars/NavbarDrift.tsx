@@ -5,6 +5,7 @@ import useMenuDialog from "@/components/kit/useMenuDialog";
 
 type NavbarDriftProps = {
   brand?: string;
+  logoSrc?: string;
   navItems?: { name: string; href: string }[];
   primaryButton?: { text: string; href: string };
   className?: string;
@@ -12,6 +13,7 @@ type NavbarDriftProps = {
 
 export default function NavbarDrift({
   brand = "Drift",
+  logoSrc = "https://storage.googleapis.com/webild/users/user_3NAGvHoBA3wO0guK1t0kncVxfxi/uploaded-1796683728561-q0ifr9s6.png",
   navItems = [
     { name: "Home", href: "#home" },
     { name: "Engine", href: "#engine" },
@@ -30,20 +32,12 @@ export default function NavbarDrift({
       <div ref={panelRef} className="relative border border-border bg-[color-mix(in_srgb,var(--background)_72%,transparent)] text-foreground backdrop-blur-[14px]">
         <div className="flex h-[2.875rem] items-center justify-between gap-4 py-[7px] pl-4 pr-[7px]">
           <a href="#home" className="flex items-center gap-2.5 text-[length:var(--text-body)]">
-            <svg viewBox="0 0 18 18" aria-hidden="true" className="size-[18px]">
-              <g fill="currentColor">
-                <circle cx="9" cy="2.2" r="1.3" />
-                <circle cx="15.8" cy="9" r="1.3" />
-                <circle cx="9" cy="15.8" r="1.3" />
-                <circle cx="2.2" cy="9" r="1.3" />
-                <circle cx="13.8" cy="4.2" r=".9" />
-                <circle cx="13.8" cy="13.8" r=".9" />
-                <circle cx="4.2" cy="13.8" r=".9" />
-                <circle cx="4.2" cy="4.2" r=".9" />
-                <circle cx="9" cy="9" r="1.6" />
-              </g>
-            </svg>
-            <p className="whitespace-nowrap">{brand}</p>
+            <img
+              src={logoSrc}
+              alt="ZAIRADIX logo"
+              className="size-5 object-contain"
+            />
+            <p className="whitespace-nowrap font-medium tracking-wide">{brand}</p>
           </a>
           <nav aria-label="Main" className="hidden items-center gap-[1.625rem] min-[94.5rem]:flex">
             {navItems.map((item) => (

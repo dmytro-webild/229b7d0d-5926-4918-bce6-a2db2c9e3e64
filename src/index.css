@@ -10,15 +10,15 @@
 
 /* webild:theme-ai */
 :root {
-  --primary-cta: #38bdf8;
-  --primary-cta-text: #0f1115;
-  --secondary-cta: #2f3c4d;
-  --secondary-cta-text: #f0f2f5;
-  --background-accent: #38bdf8;
+  --primary-cta: #d4af37;
+  --primary-cta-text: #080b12;
+  --secondary-cta: #141d30;
+  --secondary-cta-text: #f5eedc;
+  --background-accent: #dfb76c;
 
-  --background: #0f1115;
-  --foreground: #f0f2f5;
-  --card: #f6f8fb;
+  --background: #090d16;
+  --foreground: #f3f4f6;
+  --card: #0e1626;
   --card-foreground: var(--foreground);
   --popover: var(--card);
   --popover-foreground: var(--foreground);
@@ -26,25 +26,25 @@
   --primary-foreground: var(--primary-cta-text);
   --secondary: var(--secondary-cta);
   --secondary-foreground: var(--secondary-cta-text);
-  --muted: #212327;
-  --muted-foreground: #a4a6aa;
+  --muted: #151e32;
+  --muted-foreground: #94a3b8;
   --accent: var(--background-accent);
-  --accent-foreground: #0f1115;
-  --deep: #08090c;
-  --deep-foreground: #f0f2f5;
+  --accent-foreground: #080b12;
+  --deep: #05070c;
+  --deep-foreground: #f3f4f6;
   --destructive: #ff6b6b;
   --destructive-foreground: #020405;
-  --border: #36383d;
-  --input: #36383d;
+  --border: #1d283a;
+  --input: #1d283a;
   --ring: var(--primary-cta);
 
-  --particle-a: #4acfff;
-  --particle-b: #0092fa;
-  --particle-c: #00c2ff;
-  --particle-d: #0097f3;
-  --aurora-1: #30647e;
-  --aurora-2: #4186a9;
-  --aurora-3: #004877;
+  --particle-a: #d4af37;
+  --particle-b: #f3e5ab;
+  --particle-c: #aa822c;
+  --particle-d: #ffd700;
+  --aurora-1: #0e1a30;
+  --aurora-2: #182846;
+  --aurora-3: #081020;
 
   --font-heading: "Syne", "Helvetica Neue", Helvetica, Arial, sans-serif;
   --font-body: "Geist", "Helvetica Neue", Helvetica, Arial, sans-serif;
@@ -172,26 +172,29 @@
   }
 
   .btn-primary {
-    background: #ffffff;
-    color: var(--primary-foreground);
+    background: linear-gradient(135deg, #e5c158 0%, #d4af37 50%, #b8860b 100%);
+    color: #080b12;
+    box-shadow: 0 0 20px rgba(212, 175, 55, 0.25);
   }
 
   .btn-primary:hover,
   .btn-primary:focus-visible {
-    background: #dcdcdc;
+    background: linear-gradient(135deg, #f0d675 0%, #e5c158 50%, #c59618 100%);
+    box-shadow: 0 0 30px rgba(212, 175, 55, 0.45);
     outline: none;
   }
 
   .btn-secondary {
-    background: transparent;
-    color: #ffffff;
-    box-shadow: inset 0 0 0 1px #ffffff;
+    background: color-mix(in srgb, var(--background) 70%, transparent);
+    color: #f5eedc;
+    box-shadow: inset 0 0 0 1px color-mix(in srgb, #d4af37 60%, transparent);
   }
 
   .btn-secondary:hover,
   .btn-secondary:focus-visible {
-    background: #ffffff;
-    color: var(--primary-foreground);
+    background: #d4af37;
+    color: #080b12;
+    box-shadow: inset 0 0 0 1px #d4af37;
     outline: none;
   }
 
